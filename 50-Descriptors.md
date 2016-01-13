@@ -4,4 +4,4 @@
 4. creative
 5. anxious
 6. introvert
-7. 
+7. accepting
